@@ -68,7 +68,7 @@
    3. CPUs Per Task sets the desired number of cores to use for a cluster job
    4. Max Number of Streams will set the maximum number of files that can be transferred at a time
 
-6. PSF Detection/Analysis
+# 6. PSF Detection/Analysis
 
    ![alt_text](images/Useful_Tools_Settings/image6.png "image_tooltip")
 
