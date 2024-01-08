@@ -4,9 +4,9 @@ If this is your first time using the LLSM_Processing_GUI, we suggest you start w
 
 # Main Pages
 
-[1. Installation](https://github.com/abcucberkeley/LLSM_Processing_GUI/wiki/1.-Installation)
+[1. Installation and First-Time Setup](https://github.com/abcucberkeley/LLSM_Processing_GUI/wiki/1.-Installation-and-First%E2%80%90Time-Setup)
 
-[2. First-Time Setup](https://github.com/abcucberkeley/LLSM_Processing_GUI/wiki/2.-First%E2%80%90Time-Setup)
+[2. Step-By-Step Examples](https://github.com/abcucberkeley/LLSM_Processing_GUI/wiki/2.-Step%E2%80%90By%E2%80%90Step-Examples)
 
 [3. Main Settings](https://github.com/abcucberkeley/LLSM_Processing_GUI/wiki/3.-Main-Settings)
 
